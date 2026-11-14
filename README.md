@@ -10,6 +10,13 @@ Outside of my day-to-day work, I maintain a multi-environment **home cybersecuri
 
 ---
 
+## 🎓 Certifications & Training
+
+- 🛡️ Certified Ethical Hacker (CEH)
+- 🌐 Cisco CCNA Course Completed
+
+---
+
 ## 🔍 What I Work On
 
 - 🛡️ Incident Response & Security Operations
